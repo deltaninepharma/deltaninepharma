@@ -1,0 +1,19 @@
+/* Q19 option B (pending Rean): charcoal primary, brand gold #A58D52 for large accents only (rules, bars, dots, never normal-size text). Logo unchanged. */
+:root{--navy:#3F3F3F;--blue:#2E2E2E;--teal:#3F3F3F;--teal-soft:#F3EFE6;--ink:#262626;--text:#3F3F3F;--muted:#5E5E5E;--line:#E2E0DC;--tint:#F6F5F3;--tint-2:#EFEDE9}
+a{color:#2E2E2E;text-decoration-color:#A58D52;text-underline-offset:3px}
+.eyebrow,.step-label,.pillar-num{color:#5E5E5E}
+.eyebrow-light{color:#D9C79A}
+.card-num{background:#F3EFE6;color:#3F3F3F}
+.t-date{color:#3F3F3F}
+.badge-progress{background:#EFEDE9;color:#2E2E2E}
+.badge-key{background:#F3EFE6;color:#3F3F3F}
+.section-navy{background:#3F3F3F;color:#E5E5E5}
+.section-head h2::after,.page-head h1::after{content:"";display:block;width:56px;height:3px;background:#A58D52;margin-top:14px;border-radius:2px}
+.steps li::before,.timeline li.key::before{background:#A58D52}
+.timeline li.key{border-color:#A58D52;box-shadow:inset 4px 0 0 #A58D52}
+.site-nav a[aria-current="page"]{box-shadow:inset 0 -2px 0 #A58D52}
+.status-band{border-left-color:#A58D52}
+.contact-list dt{color:#D9C79A}
+.btn-primary:hover{background:#262626}
+.btn:focus-visible{outline-color:#2E2E2E}
+.section-navy .btn:focus-visible{outline-color:#fff}
